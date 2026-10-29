@@ -1,0 +1,6 @@
+{
+  "name": "Kupa",
+  "description": "تطبيق KUPA لتوصيل الطعام مع تتبع مباشر للطلبات، دفع إلكتروني متعدد، دردشة دعم فوري 24/7، ولوحة تحكم للمطاعم.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
